@@ -11,19 +11,15 @@
     "appId": "uz.compux.app",
     "productName": "COMPUX UZ",
     "win": {
-      "target": "nsis",
-      "icon": "icon.png"
+      "target": "nsis"
     },
     "nsis": {
       "oneClick": false,
-      "allowToChangeInstallationDirectory": true,
-      "installerIcon": "icon.png",
-      "installerLanguages": ["uz", "ru"]
+      "allowToChangeInstallationDirectory": true
     },
     "files": [
       "main.js",
-      "index.html",
-      "icon.png"
+      "index.html"
     ]
   },
   "devDependencies": {
