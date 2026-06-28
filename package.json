@@ -1,0 +1,33 @@
+{
+  "name": "compux-uz",
+  "version": "1.0.0",
+  "description": "COMPUX UZ - Kompyuter Servis Markazi",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "build": "electron-builder --win --x64"
+  },
+  "build": {
+    "appId": "uz.compux.app",
+    "productName": "COMPUX UZ",
+    "win": {
+      "target": "nsis",
+      "icon": "icon.png"
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "installerIcon": "icon.png",
+      "installerLanguages": ["uz", "ru"]
+    },
+    "files": [
+      "main.js",
+      "index.html",
+      "icon.png"
+    ]
+  },
+  "devDependencies": {
+    "electron": "^28.0.0",
+    "electron-builder": "^24.9.1"
+  }
+}
